@@ -1,0 +1,58 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('fondo-entrerriano.jpg'); /* Imagen de paisaje */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #3e2f1c; /* Marrón cálido */
+  text-align: center;
+  padding: 2em;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.2em;
+}
+
+.subtitulo {
+  font-size: 1.2em;
+  background-color: rgba(255, 140, 0, 0.8);
+  padding: 0.5em 1em;
+  border-radius: 12px;
+  display: inline-block;
+  color: white;
+}
+
+.question {
+  margin-top: 2em;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+button {
+  margin: 1em;
+  padding: 1em 2em;
+  font-size: 1em;
+  border: none;
+  border-radius: 10px;
+  background-color: #f4a261;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e76f51;
+}
+
+.result {
+  margin-top: 2em;
+  font-size: 1.2em;
+}
+
+.result img {
+  max-width: 80%;
+  border-radius: 12px;
+  margin-bottom: 1em;
+}
